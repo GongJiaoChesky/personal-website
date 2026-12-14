@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+*.log
+.vercel
+
+# 接阿里云域名 MCP 用的 DSH 插件源码，和网站无关，不进仓库
+dsh-plugins

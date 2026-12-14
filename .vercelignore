@@ -1,0 +1,4 @@
+# dsh-plugins 是接入阿里云域名 MCP 用的插件源码，和网站无关，不参与部署。
+dsh-plugins
+node_modules
+dist
